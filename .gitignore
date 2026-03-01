@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+ENV/
+
+# Reports (don't commit scan results)
+reports/
+scan_report_*.html
+scan_report_*.json
+scan_report_*.csv
+scan_report_*.pdf
+*.log
+scanner.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep sample screenshots
+!screenshots/
